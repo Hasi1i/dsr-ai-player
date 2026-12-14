@@ -1,0 +1,19 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.log
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Personal Dark Souls save files, metadata & automatic backups
+saves/
+
+# Large recorded vision datasets & live RL telemetry logs
+data/vision_dataset/
+data/live_experiences.jsonl
+

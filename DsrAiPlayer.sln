@@ -1,0 +1,54 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DsrAi.Core", "src\DsrAi.Core\DsrAi.Core.csproj", "{B4C52E10-7F0A-4F81-9E12-100000000001}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DsrAi.Memory", "src\DsrAi.Memory\DsrAi.Memory.csproj", "{B4C52E10-7F0A-4F81-9E12-100000000002}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DsrAi.Input", "src\DsrAi.Input\DsrAi.Input.csproj", "{B4C52E10-7F0A-4F81-9E12-100000000003}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DsrAi.RL", "src\DsrAi.RL\DsrAi.RL.csproj", "{B4C52E10-7F0A-4F81-9E12-100000000007}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DsrAi.Brain", "src\DsrAi.Brain\DsrAi.Brain.csproj", "{B4C52E10-7F0A-4F81-9E12-100000000004}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DsrAi.Runner", "src\DsrAi.Runner\DsrAi.Runner.csproj", "{B4C52E10-7F0A-4F81-9E12-100000000005}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DsrAi.Tests", "tests\DsrAi.Tests\DsrAi.Tests.csproj", "{B4C52E10-7F0A-4F81-9E12-100000000006}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B4C52E10-7F0A-4F81-9E12-100000000001}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4C52E10-7F0A-4F81-9E12-100000000001}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4C52E10-7F0A-4F81-9E12-100000000001}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4C52E10-7F0A-4F81-9E12-100000000001}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B4C52E10-7F0A-4F81-9E12-100000000002}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4C52E10-7F0A-4F81-9E12-100000000002}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4C52E10-7F0A-4F81-9E12-100000000002}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4C52E10-7F0A-4F81-9E12-100000000002}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B4C52E10-7F0A-4F81-9E12-100000000003}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4C52E10-7F0A-4F81-9E12-100000000003}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4C52E10-7F0A-4F81-9E12-100000000003}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4C52E10-7F0A-4F81-9E12-100000000003}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B4C52E10-7F0A-4F81-9E12-100000000004}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4C52E10-7F0A-4F81-9E12-100000000004}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4C52E10-7F0A-4F81-9E12-100000000004}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4C52E10-7F0A-4F81-9E12-100000000004}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B4C52E10-7F0A-4F81-9E12-100000000005}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4C52E10-7F0A-4F81-9E12-100000000005}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4C52E10-7F0A-4F81-9E12-100000000005}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4C52E10-7F0A-4F81-9E12-100000000005}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B4C52E10-7F0A-4F81-9E12-100000000006}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4C52E10-7F0A-4F81-9E12-100000000006}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4C52E10-7F0A-4F81-9E12-100000000006}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4C52E10-7F0A-4F81-9E12-100000000006}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B4C52E10-7F0A-4F81-9E12-100000000007}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4C52E10-7F0A-4F81-9E12-100000000007}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4C52E10-7F0A-4F81-9E12-100000000007}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4C52E10-7F0A-4F81-9E12-100000000007}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

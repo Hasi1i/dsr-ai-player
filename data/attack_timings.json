@@ -1,0 +1,665 @@
+{
+  "c2232": {
+    "3000": {
+      "animId": 3000,
+      "duration": 6.233,
+      "firstHitStart": 1.7,
+      "lastHitEnd": 1.867,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 1.7,
+          "end": 1.8,
+          "behaviorId": 100
+        },
+        {
+          "start": 1.767,
+          "end": 1.867,
+          "behaviorId": 101
+        }
+      ]
+    },
+    "3001": {
+      "animId": 3001,
+      "duration": 6.967,
+      "firstHitStart": 2.233,
+      "lastHitEnd": 2.533,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 2.233,
+          "end": 2.4,
+          "behaviorId": 110
+        },
+        {
+          "start": 2.4,
+          "end": 2.533,
+          "behaviorId": 111
+        }
+      ]
+    },
+    "3002": {
+      "animId": 3002,
+      "duration": 6.867,
+      "firstHitStart": 1.167,
+      "lastHitEnd": 1.433,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 1.167,
+          "end": 1.433,
+          "behaviorId": 120
+        }
+      ]
+    },
+    "3003": {
+      "animId": 3003,
+      "duration": 4.667,
+      "firstHitStart": 1.5,
+      "lastHitEnd": 1.733,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 1.5,
+          "end": 1.733,
+          "behaviorId": 130
+        }
+      ]
+    },
+    "3004": {
+      "animId": 3004,
+      "duration": 4.367,
+      "firstHitStart": 1.067,
+      "lastHitEnd": 1.3,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 1.067,
+          "end": 1.3,
+          "behaviorId": 140
+        }
+      ]
+    },
+    "3005": {
+      "animId": 3005,
+      "duration": 4.333,
+      "firstHitStart": 1.4,
+      "lastHitEnd": 1.8,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 1.4,
+          "end": 1.8,
+          "behaviorId": 150
+        }
+      ]
+    },
+    "3006": {
+      "animId": 3006,
+      "duration": 4.767,
+      "firstHitStart": 1.5,
+      "lastHitEnd": 1.867,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 1.5,
+          "end": 1.733,
+          "behaviorId": 160
+        },
+        {
+          "start": 1.733,
+          "end": 1.867,
+          "behaviorId": 161
+        }
+      ]
+    },
+    "3007": {
+      "animId": 3007,
+      "duration": 4.7,
+      "firstHitStart": 1.6,
+      "lastHitEnd": 1.8,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 1.6,
+          "end": 1.667,
+          "behaviorId": 170
+        },
+        {
+          "start": 1.667,
+          "end": 1.8,
+          "behaviorId": 171
+        }
+      ]
+    },
+    "3008": {
+      "animId": 3008,
+      "duration": 7.167,
+      "firstHitStart": 3.7,
+      "lastHitEnd": 4.1,
+      "isAoeOrJump": true,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 3.7,
+          "end": 3.867,
+          "behaviorId": 180
+        },
+        {
+          "start": 3.867,
+          "end": 4.1,
+          "behaviorId": 181
+        }
+      ]
+    },
+    "3009": {
+      "animId": 3009,
+      "duration": 5.533,
+      "firstHitStart": 2.0,
+      "lastHitEnd": 2.1,
+      "isAoeOrJump": true,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 2.0,
+          "end": 2.1,
+          "behaviorId": -1
+        }
+      ]
+    },
+    "3010": {
+      "animId": 3010,
+      "duration": 7.9,
+      "firstHitStart": 2.567,
+      "lastHitEnd": 2.9,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 2.567,
+          "end": 2.733,
+          "behaviorId": 200
+        },
+        {
+          "start": 2.733,
+          "end": 2.9,
+          "behaviorId": 201
+        }
+      ]
+    },
+    "3011": {
+      "animId": 3011,
+      "duration": 7.9,
+      "firstHitStart": 1.033,
+      "lastHitEnd": 1.233,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 1.033,
+          "end": 1.233,
+          "behaviorId": 220
+        }
+      ]
+    },
+    "3012": {
+      "animId": 3012,
+      "duration": 7.9,
+      "firstHitStart": 1.7,
+      "lastHitEnd": 2.1,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 1.7,
+          "end": 1.933,
+          "behaviorId": 230
+        },
+        {
+          "start": 1.933,
+          "end": 2.1,
+          "behaviorId": 231
+        }
+      ]
+    },
+    "3013": {
+      "animId": 3013,
+      "duration": 7.9,
+      "firstHitStart": 1.7,
+      "lastHitEnd": 2.067,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 1.7,
+          "end": 1.933,
+          "behaviorId": 240
+        },
+        {
+          "start": 1.933,
+          "end": 2.067,
+          "behaviorId": 241
+        }
+      ]
+    },
+    "3014": {
+      "animId": 3014,
+      "duration": 6.0,
+      "firstHitStart": 1.633,
+      "lastHitEnd": 2.167,
+      "isAoeOrJump": true,
+      "isMultiHit": true,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 1.633,
+          "end": 1.867,
+          "behaviorId": 260
+        },
+        {
+          "start": 1.7,
+          "end": 1.9,
+          "behaviorId": 251
+        },
+        {
+          "start": 1.967,
+          "end": 2.167,
+          "behaviorId": 252
+        },
+        {
+          "start": 1.967,
+          "end": 2.167,
+          "behaviorId": 253
+        }
+      ]
+    },
+    "3023": {
+      "animId": 3023,
+      "duration": 26.467,
+      "firstHitStart": 1.9,
+      "lastHitEnd": 3.367,
+      "isAoeOrJump": true,
+      "isMultiHit": true,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 1.9,
+          "end": 2.067,
+          "behaviorId": 250
+        },
+        {
+          "start": 2.8,
+          "end": 3.1,
+          "behaviorId": 251
+        },
+        {
+          "start": 3.167,
+          "end": 3.367,
+          "behaviorId": 252
+        },
+        {
+          "start": 3.167,
+          "end": 3.367,
+          "behaviorId": 253
+        }
+      ]
+    }
+  },
+  "c2500": {
+    "3000": {
+      "animId": 3000,
+      "duration": 2.967,
+      "firstHitStart": 0.967,
+      "lastHitEnd": 1.1,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 0.967,
+          "end": 1.1,
+          "behaviorId": 100
+        }
+      ]
+    },
+    "3001": {
+      "animId": 3001,
+      "duration": 2.933,
+      "firstHitStart": 0.7,
+      "lastHitEnd": 0.833,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 0.7,
+          "end": 0.833,
+          "behaviorId": 110
+        }
+      ]
+    },
+    "3002": {
+      "animId": 3002,
+      "duration": 3.833,
+      "firstHitStart": 0.967,
+      "lastHitEnd": 1.167,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 0.967,
+          "end": 1.167,
+          "behaviorId": 120
+        }
+      ]
+    },
+    "3003": {
+      "animId": 3003,
+      "duration": 4.633,
+      "firstHitStart": 1.067,
+      "lastHitEnd": 1.2,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 1.067,
+          "end": 1.2,
+          "behaviorId": 130
+        }
+      ]
+    },
+    "3004": {
+      "animId": 3004,
+      "duration": 3.633,
+      "firstHitStart": 0.833,
+      "lastHitEnd": 0.967,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 0.833,
+          "end": 0.967,
+          "behaviorId": 140
+        }
+      ]
+    },
+    "3005": {
+      "animId": 3005,
+      "duration": 3.7,
+      "firstHitStart": 0.9,
+      "lastHitEnd": 1.033,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 0.9,
+          "end": 1.033,
+          "behaviorId": 150
+        }
+      ]
+    },
+    "3006": {
+      "animId": 3006,
+      "duration": 3.7,
+      "firstHitStart": 0.967,
+      "lastHitEnd": 1.1,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 0.967,
+          "end": 1.1,
+          "behaviorId": 150
+        }
+      ]
+    },
+    "3007": {
+      "animId": 3007,
+      "duration": 3.567,
+      "firstHitStart": 0.967,
+      "lastHitEnd": 1.1,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 0.967,
+          "end": 1.1,
+          "behaviorId": 170
+        }
+      ]
+    },
+    "3008": {
+      "animId": 3008,
+      "duration": 4.167,
+      "firstHitStart": 1.033,
+      "lastHitEnd": 2.6,
+      "isAoeOrJump": false,
+      "isMultiHit": true,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 1.033,
+          "end": 1.133,
+          "behaviorId": 180
+        },
+        {
+          "start": 1.333,
+          "end": 1.433,
+          "behaviorId": 180
+        },
+        {
+          "start": 1.667,
+          "end": 1.767,
+          "behaviorId": 180
+        },
+        {
+          "start": 1.933,
+          "end": 2.033,
+          "behaviorId": 180
+        },
+        {
+          "start": 2.233,
+          "end": 2.333,
+          "behaviorId": 180
+        },
+        {
+          "start": 2.5,
+          "end": 2.6,
+          "behaviorId": 180
+        }
+      ]
+    },
+    "13000": {
+      "animId": 13000,
+      "duration": 2.867,
+      "firstHitStart": 0.567,
+      "lastHitEnd": 0.7,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 0.567,
+          "end": 0.7,
+          "behaviorId": 200
+        }
+      ]
+    },
+    "13001": {
+      "animId": 13001,
+      "duration": 3.0,
+      "firstHitStart": 0.367,
+      "lastHitEnd": 0.5,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 0.367,
+          "end": 0.5,
+          "behaviorId": 210
+        }
+      ]
+    },
+    "13002": {
+      "animId": 13002,
+      "duration": 3.033,
+      "firstHitStart": 0.267,
+      "lastHitEnd": 1.233,
+      "isAoeOrJump": false,
+      "isMultiHit": true,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 0.267,
+          "end": 0.367,
+          "behaviorId": 220
+        },
+        {
+          "start": 0.433,
+          "end": 0.533,
+          "behaviorId": 220
+        },
+        {
+          "start": 0.733,
+          "end": 0.833,
+          "behaviorId": 220
+        },
+        {
+          "start": 1.1,
+          "end": 1.233,
+          "behaviorId": 220
+        }
+      ]
+    },
+    "13003": {
+      "animId": 13003,
+      "duration": 3.7,
+      "firstHitStart": 0.867,
+      "lastHitEnd": 1.0,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 0.867,
+          "end": 1.0,
+          "behaviorId": 230
+        }
+      ]
+    },
+    "13004": {
+      "animId": 13004,
+      "duration": 3.7,
+      "firstHitStart": 0.933,
+      "lastHitEnd": 1.067,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 0.933,
+          "end": 1.067,
+          "behaviorId": 240
+        }
+      ]
+    },
+    "13005": {
+      "animId": 13005,
+      "duration": 4.033,
+      "firstHitStart": 1.033,
+      "lastHitEnd": 1.167,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 1.033,
+          "end": 1.167,
+          "behaviorId": 250
+        }
+      ]
+    },
+    "13006": {
+      "animId": 13006,
+      "duration": 2.967,
+      "firstHitStart": 0.633,
+      "lastHitEnd": 1.4,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": false,
+      "hitboxes": [
+        {
+          "start": 0.633,
+          "end": 0.833,
+          "behaviorId": 260
+        },
+        {
+          "start": 1.167,
+          "end": 1.4,
+          "behaviorId": 260
+        }
+      ]
+    },
+    "23000": {
+      "animId": 23000,
+      "duration": 3.067,
+      "firstHitStart": 1.767,
+      "lastHitEnd": 1.8,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": true,
+      "hitboxes": [
+        {
+          "start": 1.767,
+          "end": 1.8,
+          "behaviorId": -1
+        }
+      ]
+    },
+    "23001": {
+      "animId": 23001,
+      "duration": 3.067,
+      "firstHitStart": 1.767,
+      "lastHitEnd": 1.8,
+      "isAoeOrJump": false,
+      "isMultiHit": false,
+      "isProjectile": true,
+      "hitboxes": [
+        {
+          "start": 1.767,
+          "end": 1.8,
+          "behaviorId": -1
+        }
+      ]
+    }
+  }
+}

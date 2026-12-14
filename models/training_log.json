@@ -1,0 +1,883 @@
+{
+  "trainedUtc": "2026-12-14T14:08:55.5041374+00:00",
+  "elapsedSeconds": 43.8000131,
+  "parameters": 24875,
+  "iterations": 80,
+  "seed": 2031,
+  "baseline": {
+    "BossWinRate": 1,
+    "HollowSingleWinRate": 1,
+    "HollowPairWinRate": 1,
+    "AvgBossDodges": 1.65,
+    "AvgBossReward": 16.481144,
+    "BossActionCounts": [
+      1291,
+      792,
+      6,
+      524,
+      92,
+      532,
+      0,
+      0,
+      192,
+      21
+    ],
+    "HollowActionCounts": [
+      858,
+      80,
+      0,
+      116,
+      108,
+      483,
+      0,
+      0,
+      226,
+      1
+    ],
+    "AvgHollowBlocks": 0,
+    "AvgBossHealDist": 11.514103,
+    "SafeBossHealRatio": 1,
+    "BossDoubleChugs": 4,
+    "BossHitlessRate": 0.85,
+    "HollowHitlessRate": 0.95
+  },
+  "finalEval": {
+    "BossWinRate": 1,
+    "HollowSingleWinRate": 0.96666664,
+    "HollowPairWinRate": 1,
+    "AvgBossDodges": 1.8666667,
+    "AvgBossReward": 19.124176,
+    "BossActionCounts": [
+      2368,
+      61,
+      1,
+      729,
+      664,
+      1433,
+      0,
+      9,
+      300,
+      48
+    ],
+    "HollowActionCounts": [
+      751,
+      0,
+      0,
+      3,
+      580,
+      890,
+      0,
+      47,
+      327,
+      58
+    ],
+    "AvgHollowBlocks": 0.016666668,
+    "AvgBossHealDist": 10.685706,
+    "SafeBossHealRatio": 1,
+    "BossDoubleChugs": 7,
+    "BossHitlessRate": 0.93333334,
+    "HollowHitlessRate": 0.95
+  },
+  "history": [
+    {
+      "Iteration": 1,
+      "EpisodesCompleted": 13,
+      "MeanEpisodeReward": 8.49475,
+      "BossWinRate": 0.8333333,
+      "HollowWinRate": 0.85714287,
+      "MeanEntropy": 1.1222818,
+      "PolicyLoss": -0.006275321,
+      "ValueLoss": 1.8556988
+    },
+    {
+      "Iteration": 2,
+      "EpisodesCompleted": 19,
+      "MeanEpisodeReward": 12.47293,
+      "BossWinRate": 0.8181818,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.1317116,
+      "PolicyLoss": -0.009868667,
+      "ValueLoss": 1.7011257
+    },
+    {
+      "Iteration": 3,
+      "EpisodesCompleted": 14,
+      "MeanEpisodeReward": 11.974725,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.1365234,
+      "PolicyLoss": -0.012275299,
+      "ValueLoss": 1.4452522
+    },
+    {
+      "Iteration": 4,
+      "EpisodesCompleted": 22,
+      "MeanEpisodeReward": 10.191539,
+      "BossWinRate": 0.8,
+      "HollowWinRate": 0.9411765,
+      "MeanEntropy": 1.10212,
+      "PolicyLoss": -0.007624672,
+      "ValueLoss": 2.478562
+    },
+    {
+      "Iteration": 5,
+      "EpisodesCompleted": 22,
+      "MeanEpisodeReward": 12.216618,
+      "BossWinRate": 0.875,
+      "HollowWinRate": 0.9285714,
+      "MeanEntropy": 1.065603,
+      "PolicyLoss": -0.010095758,
+      "ValueLoss": 1.8091655
+    },
+    {
+      "Iteration": 6,
+      "EpisodesCompleted": 15,
+      "MeanEpisodeReward": 12.313951,
+      "BossWinRate": 0.875,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.1387773,
+      "PolicyLoss": -0.006897338,
+      "ValueLoss": 1.5030075
+    },
+    {
+      "Iteration": 7,
+      "EpisodesCompleted": 16,
+      "MeanEpisodeReward": 12.757084,
+      "BossWinRate": 1,
+      "HollowWinRate": 0.875,
+      "MeanEntropy": 1.1550645,
+      "PolicyLoss": -0.006762022,
+      "ValueLoss": 1.952851
+    },
+    {
+      "Iteration": 8,
+      "EpisodesCompleted": 17,
+      "MeanEpisodeReward": 10.85194,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.130323,
+      "PolicyLoss": -0.0039351587,
+      "ValueLoss": 1.7805152
+    },
+    {
+      "Iteration": 9,
+      "EpisodesCompleted": 18,
+      "MeanEpisodeReward": 12.522112,
+      "BossWinRate": 0.8888889,
+      "HollowWinRate": 0.8888889,
+      "MeanEntropy": 1.1256323,
+      "PolicyLoss": -0.007201555,
+      "ValueLoss": 1.763699
+    },
+    {
+      "Iteration": 10,
+      "EpisodesCompleted": 21,
+      "MeanEpisodeReward": 13.327642,
+      "BossWinRate": 0.90909094,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.0877588,
+      "PolicyLoss": -0.0055818716,
+      "ValueLoss": 1.5685248
+    },
+    {
+      "Iteration": 11,
+      "EpisodesCompleted": 24,
+      "MeanEpisodeReward": 13.252435,
+      "BossWinRate": 0.8888889,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.0866032,
+      "PolicyLoss": -0.0064986995,
+      "ValueLoss": 1.1596384
+    },
+    {
+      "Iteration": 12,
+      "EpisodesCompleted": 22,
+      "MeanEpisodeReward": 12.098188,
+      "BossWinRate": 0.8888889,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.1276704,
+      "PolicyLoss": -0.0074551743,
+      "ValueLoss": 1.4423984
+    },
+    {
+      "Iteration": 13,
+      "EpisodesCompleted": 16,
+      "MeanEpisodeReward": 14.433507,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.1409464,
+      "PolicyLoss": -0.0029260793,
+      "ValueLoss": 0.8879834
+    },
+    {
+      "Iteration": 14,
+      "EpisodesCompleted": 13,
+      "MeanEpisodeReward": 17.268469,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.1404669,
+      "PolicyLoss": -0.007164536,
+      "ValueLoss": 0.5306062
+    },
+    {
+      "Iteration": 15,
+      "EpisodesCompleted": 19,
+      "MeanEpisodeReward": 15.362367,
+      "BossWinRate": 0.90909094,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.1098218,
+      "PolicyLoss": -0.0046900325,
+      "ValueLoss": 1.0080001
+    },
+    {
+      "Iteration": 16,
+      "EpisodesCompleted": 23,
+      "MeanEpisodeReward": 13.396793,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.0950035,
+      "PolicyLoss": -0.007679929,
+      "ValueLoss": 1.0874414
+    },
+    {
+      "Iteration": 17,
+      "EpisodesCompleted": 23,
+      "MeanEpisodeReward": 14.221405,
+      "BossWinRate": 0.875,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.0729321,
+      "PolicyLoss": -0.0070828972,
+      "ValueLoss": 0.77628213
+    },
+    {
+      "Iteration": 18,
+      "EpisodesCompleted": 25,
+      "MeanEpisodeReward": 14.446054,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.0892538,
+      "PolicyLoss": -0.00426925,
+      "ValueLoss": 1.1674831
+    },
+    {
+      "Iteration": 19,
+      "EpisodesCompleted": 21,
+      "MeanEpisodeReward": 12.04315,
+      "BossWinRate": 0.7,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.0524564,
+      "PolicyLoss": -0.0029129495,
+      "ValueLoss": 2.0733137
+    },
+    {
+      "Iteration": 20,
+      "EpisodesCompleted": 14,
+      "MeanEpisodeReward": 15.408152,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.1074692,
+      "PolicyLoss": -0.006638158,
+      "ValueLoss": 0.7477373
+    },
+    {
+      "Iteration": 21,
+      "EpisodesCompleted": 26,
+      "MeanEpisodeReward": 12.463513,
+      "BossWinRate": 0.85714287,
+      "HollowWinRate": 0.9166667,
+      "MeanEntropy": 1.105927,
+      "PolicyLoss": -0.0028391362,
+      "ValueLoss": 1.8597877
+    },
+    {
+      "Iteration": 22,
+      "EpisodesCompleted": 21,
+      "MeanEpisodeReward": 14.3385515,
+      "BossWinRate": 1,
+      "HollowWinRate": 0.9230769,
+      "MeanEntropy": 1.0682184,
+      "PolicyLoss": -0.006760856,
+      "ValueLoss": 0.9560612
+    },
+    {
+      "Iteration": 23,
+      "EpisodesCompleted": 29,
+      "MeanEpisodeReward": 14.263354,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.0763898,
+      "PolicyLoss": -0.006513169,
+      "ValueLoss": 0.77227205
+    },
+    {
+      "Iteration": 24,
+      "EpisodesCompleted": 29,
+      "MeanEpisodeReward": 12.470578,
+      "BossWinRate": 0.75,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.0508105,
+      "PolicyLoss": -0.0031563202,
+      "ValueLoss": 1.9887891
+    },
+    {
+      "Iteration": 25,
+      "EpisodesCompleted": 22,
+      "MeanEpisodeReward": 13.525857,
+      "BossWinRate": 0.8888889,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.0811427,
+      "PolicyLoss": -0.0042055123,
+      "ValueLoss": 1.2826064
+    },
+    {
+      "Iteration": 26,
+      "EpisodesCompleted": 21,
+      "MeanEpisodeReward": 15.821587,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.0922381,
+      "PolicyLoss": -0.003321461,
+      "ValueLoss": 0.43493363
+    },
+    {
+      "Iteration": 27,
+      "EpisodesCompleted": 17,
+      "MeanEpisodeReward": 15.10233,
+      "BossWinRate": 0.875,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.0795314,
+      "PolicyLoss": -0.003553885,
+      "ValueLoss": 0.65528697
+    },
+    {
+      "Iteration": 28,
+      "EpisodesCompleted": 21,
+      "MeanEpisodeReward": 15.77932,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.1044158,
+      "PolicyLoss": -0.0052144662,
+      "ValueLoss": 0.46498498
+    },
+    {
+      "Iteration": 29,
+      "EpisodesCompleted": 20,
+      "MeanEpisodeReward": 12.153088,
+      "BossWinRate": 0.8181818,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.091507,
+      "PolicyLoss": -0.0065242127,
+      "ValueLoss": 1.2010596
+    },
+    {
+      "Iteration": 30,
+      "EpisodesCompleted": 18,
+      "MeanEpisodeReward": 15.146967,
+      "BossWinRate": 0.85714287,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.1071079,
+      "PolicyLoss": -0.0030749738,
+      "ValueLoss": 1.2281317
+    },
+    {
+      "Iteration": 31,
+      "EpisodesCompleted": 26,
+      "MeanEpisodeReward": 15.496893,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.0851496,
+      "PolicyLoss": -0.0044864123,
+      "ValueLoss": 0.5366998
+    },
+    {
+      "Iteration": 32,
+      "EpisodesCompleted": 21,
+      "MeanEpisodeReward": 16.488104,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.1091766,
+      "PolicyLoss": -0.005677242,
+      "ValueLoss": 0.4849946
+    },
+    {
+      "Iteration": 33,
+      "EpisodesCompleted": 26,
+      "MeanEpisodeReward": 11.90748,
+      "BossWinRate": 0.875,
+      "HollowWinRate": 0.8888889,
+      "MeanEntropy": 1.0783063,
+      "PolicyLoss": -0.004896992,
+      "ValueLoss": 1.9809074
+    },
+    {
+      "Iteration": 34,
+      "EpisodesCompleted": 23,
+      "MeanEpisodeReward": 14.049771,
+      "BossWinRate": 0.875,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.1272013,
+      "PolicyLoss": -0.0036519642,
+      "ValueLoss": 0.9994185
+    },
+    {
+      "Iteration": 35,
+      "EpisodesCompleted": 21,
+      "MeanEpisodeReward": 14.425579,
+      "BossWinRate": 0.8888889,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.1176242,
+      "PolicyLoss": -0.0052342275,
+      "ValueLoss": 1.2697772
+    },
+    {
+      "Iteration": 36,
+      "EpisodesCompleted": 21,
+      "MeanEpisodeReward": 13.980061,
+      "BossWinRate": 0.90909094,
+      "HollowWinRate": 0.9,
+      "MeanEntropy": 1.1390331,
+      "PolicyLoss": -0.0052231564,
+      "ValueLoss": 0.8825919
+    },
+    {
+      "Iteration": 37,
+      "EpisodesCompleted": 18,
+      "MeanEpisodeReward": 14.796944,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.1640579,
+      "PolicyLoss": -0.0059561073,
+      "ValueLoss": 0.90964127
+    },
+    {
+      "Iteration": 38,
+      "EpisodesCompleted": 24,
+      "MeanEpisodeReward": 14.100032,
+      "BossWinRate": 0.9285714,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.145333,
+      "PolicyLoss": -0.004034455,
+      "ValueLoss": 0.9461144
+    },
+    {
+      "Iteration": 39,
+      "EpisodesCompleted": 23,
+      "MeanEpisodeReward": 14.3153,
+      "BossWinRate": 0.9166667,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.1225456,
+      "PolicyLoss": -0.0054646456,
+      "ValueLoss": 1.4255565
+    },
+    {
+      "Iteration": 40,
+      "EpisodesCompleted": 21,
+      "MeanEpisodeReward": 13.682572,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.1211967,
+      "PolicyLoss": -0.004584188,
+      "ValueLoss": 0.9853811
+    },
+    {
+      "Iteration": 41,
+      "EpisodesCompleted": 30,
+      "MeanEpisodeReward": 12.964335,
+      "BossWinRate": 0.85714287,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.0536568,
+      "PolicyLoss": -0.0024487192,
+      "ValueLoss": 1.4683056
+    },
+    {
+      "Iteration": 42,
+      "EpisodesCompleted": 21,
+      "MeanEpisodeReward": 14.150324,
+      "BossWinRate": 0.8888889,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.1313399,
+      "PolicyLoss": -0.0059704576,
+      "ValueLoss": 1.3177408
+    },
+    {
+      "Iteration": 43,
+      "EpisodesCompleted": 22,
+      "MeanEpisodeReward": 13.580091,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.0938855,
+      "PolicyLoss": -0.0061113806,
+      "ValueLoss": 0.991245
+    },
+    {
+      "Iteration": 44,
+      "EpisodesCompleted": 21,
+      "MeanEpisodeReward": 9.446172,
+      "BossWinRate": 1,
+      "HollowWinRate": 0.9230769,
+      "MeanEntropy": 1.0484325,
+      "PolicyLoss": -0.0010098653,
+      "ValueLoss": 2.7894292
+    },
+    {
+      "Iteration": 45,
+      "EpisodesCompleted": 20,
+      "MeanEpisodeReward": 14.5643,
+      "BossWinRate": 1,
+      "HollowWinRate": 0.9230769,
+      "MeanEntropy": 1.0588759,
+      "PolicyLoss": -0.0048319865,
+      "ValueLoss": 1.1340963
+    },
+    {
+      "Iteration": 46,
+      "EpisodesCompleted": 21,
+      "MeanEpisodeReward": 12.117326,
+      "BossWinRate": 0.875,
+      "HollowWinRate": 0.9230769,
+      "MeanEntropy": 1.0618235,
+      "PolicyLoss": -0.004369199,
+      "ValueLoss": 3.2219229
+    },
+    {
+      "Iteration": 47,
+      "EpisodesCompleted": 26,
+      "MeanEpisodeReward": 15.388793,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 0.99023014,
+      "PolicyLoss": -0.0051037674,
+      "ValueLoss": 0.6645936
+    },
+    {
+      "Iteration": 48,
+      "EpisodesCompleted": 17,
+      "MeanEpisodeReward": 16.137775,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.0767677,
+      "PolicyLoss": -0.0047861785,
+      "ValueLoss": 0.5782403
+    },
+    {
+      "Iteration": 49,
+      "EpisodesCompleted": 17,
+      "MeanEpisodeReward": 17.090057,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.072121,
+      "PolicyLoss": -0.0038237553,
+      "ValueLoss": 0.53288364
+    },
+    {
+      "Iteration": 50,
+      "EpisodesCompleted": 17,
+      "MeanEpisodeReward": 13.717508,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.0728837,
+      "PolicyLoss": -0.004881311,
+      "ValueLoss": 0.88717
+    },
+    {
+      "Iteration": 51,
+      "EpisodesCompleted": 21,
+      "MeanEpisodeReward": 14.634448,
+      "BossWinRate": 0.875,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.0531082,
+      "PolicyLoss": -0.0074112965,
+      "ValueLoss": 1.7619839
+    },
+    {
+      "Iteration": 52,
+      "EpisodesCompleted": 28,
+      "MeanEpisodeReward": 14.259751,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 0.9796351,
+      "PolicyLoss": -0.006279832,
+      "ValueLoss": 1.1249195
+    },
+    {
+      "Iteration": 53,
+      "EpisodesCompleted": 21,
+      "MeanEpisodeReward": 16.318052,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.0251386,
+      "PolicyLoss": -0.0037822155,
+      "ValueLoss": 0.5118098
+    },
+    {
+      "Iteration": 54,
+      "EpisodesCompleted": 20,
+      "MeanEpisodeReward": 15.371933,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.0521469,
+      "PolicyLoss": -0.005020875,
+      "ValueLoss": 0.7722561
+    },
+    {
+      "Iteration": 55,
+      "EpisodesCompleted": 16,
+      "MeanEpisodeReward": 17.601704,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 0.9962295,
+      "PolicyLoss": -0.006434226,
+      "ValueLoss": 0.21652088
+    },
+    {
+      "Iteration": 56,
+      "EpisodesCompleted": 15,
+      "MeanEpisodeReward": 12.775485,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.0555415,
+      "PolicyLoss": -0.0029636314,
+      "ValueLoss": 1.2017157
+    },
+    {
+      "Iteration": 57,
+      "EpisodesCompleted": 22,
+      "MeanEpisodeReward": 16.394274,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.0262468,
+      "PolicyLoss": -0.0032605361,
+      "ValueLoss": 0.33948976
+    },
+    {
+      "Iteration": 58,
+      "EpisodesCompleted": 21,
+      "MeanEpisodeReward": 15.484793,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 0.9899025,
+      "PolicyLoss": -0.0028148515,
+      "ValueLoss": 0.4742811
+    },
+    {
+      "Iteration": 59,
+      "EpisodesCompleted": 20,
+      "MeanEpisodeReward": 14.881141,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.0221504,
+      "PolicyLoss": -0.0037556048,
+      "ValueLoss": 0.736865
+    },
+    {
+      "Iteration": 60,
+      "EpisodesCompleted": 30,
+      "MeanEpisodeReward": 15.307474,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 0.96452606,
+      "PolicyLoss": -0.0038580168,
+      "ValueLoss": 0.81662
+    },
+    {
+      "Iteration": 61,
+      "EpisodesCompleted": 29,
+      "MeanEpisodeReward": 13.757357,
+      "BossWinRate": 1,
+      "HollowWinRate": 0.9583333,
+      "MeanEntropy": 0.9406027,
+      "PolicyLoss": -0.00294177,
+      "ValueLoss": 1.0790042
+    },
+    {
+      "Iteration": 62,
+      "EpisodesCompleted": 24,
+      "MeanEpisodeReward": 15.751621,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.0247593,
+      "PolicyLoss": -0.002480864,
+      "ValueLoss": 0.49992386
+    },
+    {
+      "Iteration": 63,
+      "EpisodesCompleted": 20,
+      "MeanEpisodeReward": 16.64595,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 0.98409563,
+      "PolicyLoss": -0.0040179747,
+      "ValueLoss": 0.42649487
+    },
+    {
+      "Iteration": 64,
+      "EpisodesCompleted": 21,
+      "MeanEpisodeReward": 13.362004,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.0150161,
+      "PolicyLoss": -0.0025381122,
+      "ValueLoss": 1.4766093
+    },
+    {
+      "Iteration": 65,
+      "EpisodesCompleted": 17,
+      "MeanEpisodeReward": 14.238955,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.0447501,
+      "PolicyLoss": -0.0029653406,
+      "ValueLoss": 0.9902637
+    },
+    {
+      "Iteration": 66,
+      "EpisodesCompleted": 22,
+      "MeanEpisodeReward": 15.86793,
+      "BossWinRate": 0.9,
+      "HollowWinRate": 1,
+      "MeanEntropy": 0.9716794,
+      "PolicyLoss": -0.0028696395,
+      "ValueLoss": 0.6632156
+    },
+    {
+      "Iteration": 67,
+      "EpisodesCompleted": 18,
+      "MeanEpisodeReward": 15.769469,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.019518,
+      "PolicyLoss": -0.0031873444,
+      "ValueLoss": 0.8463346
+    },
+    {
+      "Iteration": 68,
+      "EpisodesCompleted": 23,
+      "MeanEpisodeReward": 12.167546,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 0.97213674,
+      "PolicyLoss": -0.003930639,
+      "ValueLoss": 1.6016332
+    },
+    {
+      "Iteration": 69,
+      "EpisodesCompleted": 22,
+      "MeanEpisodeReward": 14.768014,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 0.97631705,
+      "PolicyLoss": -0.0019203044,
+      "ValueLoss": 0.6641111
+    },
+    {
+      "Iteration": 70,
+      "EpisodesCompleted": 28,
+      "MeanEpisodeReward": 14.050178,
+      "BossWinRate": 0.8888889,
+      "HollowWinRate": 1,
+      "MeanEntropy": 0.89123255,
+      "PolicyLoss": -0.00620271,
+      "ValueLoss": 1.5289885
+    },
+    {
+      "Iteration": 71,
+      "EpisodesCompleted": 20,
+      "MeanEpisodeReward": 12.111934,
+      "BossWinRate": 0.7777778,
+      "HollowWinRate": 1,
+      "MeanEntropy": 0.93007135,
+      "PolicyLoss": -0.0011932581,
+      "ValueLoss": 1.6415284
+    },
+    {
+      "Iteration": 72,
+      "EpisodesCompleted": 26,
+      "MeanEpisodeReward": 12.751188,
+      "BossWinRate": 0.75,
+      "HollowWinRate": 1,
+      "MeanEntropy": 0.89697176,
+      "PolicyLoss": -0.003555099,
+      "ValueLoss": 1.1293025
+    },
+    {
+      "Iteration": 73,
+      "EpisodesCompleted": 22,
+      "MeanEpisodeReward": 12.526352,
+      "BossWinRate": 0.8,
+      "HollowWinRate": 1,
+      "MeanEntropy": 0.9284708,
+      "PolicyLoss": -0.002170796,
+      "ValueLoss": 1.7028207
+    },
+    {
+      "Iteration": 74,
+      "EpisodesCompleted": 28,
+      "MeanEpisodeReward": 13.938135,
+      "BossWinRate": 0.875,
+      "HollowWinRate": 1,
+      "MeanEntropy": 0.8848221,
+      "PolicyLoss": -0.0034729652,
+      "ValueLoss": 1.5739102
+    },
+    {
+      "Iteration": 75,
+      "EpisodesCompleted": 20,
+      "MeanEpisodeReward": 9.408691,
+      "BossWinRate": 0.6666667,
+      "HollowWinRate": 1,
+      "MeanEntropy": 0.9591958,
+      "PolicyLoss": -0.0011444357,
+      "ValueLoss": 2.4554029
+    },
+    {
+      "Iteration": 76,
+      "EpisodesCompleted": 24,
+      "MeanEpisodeReward": 15.255341,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 0.9297141,
+      "PolicyLoss": -0.0030507892,
+      "ValueLoss": 0.8481101
+    },
+    {
+      "Iteration": 77,
+      "EpisodesCompleted": 18,
+      "MeanEpisodeReward": 14.857755,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 1.0101962,
+      "PolicyLoss": -0.0026421668,
+      "ValueLoss": 1.0871904
+    },
+    {
+      "Iteration": 78,
+      "EpisodesCompleted": 28,
+      "MeanEpisodeReward": 10.953607,
+      "BossWinRate": 0.90909094,
+      "HollowWinRate": 0.9411765,
+      "MeanEntropy": 0.9608812,
+      "PolicyLoss": -0.0026500612,
+      "ValueLoss": 2.4616208
+    },
+    {
+      "Iteration": 79,
+      "EpisodesCompleted": 23,
+      "MeanEpisodeReward": 13.7093725,
+      "BossWinRate": 1,
+      "HollowWinRate": 0.9230769,
+      "MeanEntropy": 0.93951815,
+      "PolicyLoss": -0.0035356875,
+      "ValueLoss": 1.4041002
+    },
+    {
+      "Iteration": 80,
+      "EpisodesCompleted": 19,
+      "MeanEpisodeReward": 16.50411,
+      "BossWinRate": 1,
+      "HollowWinRate": 1,
+      "MeanEntropy": 0.9726758,
+      "PolicyLoss": -0.0032622141,
+      "ValueLoss": 1.0935241
+    }
+  ]
+}
