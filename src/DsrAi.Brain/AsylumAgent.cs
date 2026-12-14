@@ -429,10 +429,11 @@ public sealed class AsylumAgent
                 }
 
                 var tap = TryPulseInteract(snap.TimestampSeconds, 0.75);
-                // Gently nudge forward if >1.15m away OR if the character body isn't facing the door/bonfire yet
+                // Gently nudge forward if >1.15m away OR if the character body isn't facing the door/bonfire yet.
+                // Never hold WalkSlow (LeftAlt) alongside E/W here — Alt+E/Alt+W sends WM_SYSCHAR and plays Windows 11's Background.wav ding!
                 var needBodyTurn = yawErr < 0.45f && bodyYawErr > 0.55f;
                 var nudge = distToObject > 1.15f ? 0.55f : (needBodyTurn ? 0.40f : 0f);
-                return ($"{label}:Interact", faceCmd with { MoveForward = nudge, WalkSlow = needBodyTurn && distToObject <= 1.15f, TapInteract = tap });
+                return ($"{label}:Interact", faceCmd with { MoveForward = nudge, TapInteract = tap });
             }
 
             // Guard against lingering Lock-On preventing camera rotation toward fog gate / door!
